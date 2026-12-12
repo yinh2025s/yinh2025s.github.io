@@ -238,3 +238,9 @@ img {
 }
 /* Visible keyboard focus complements the dusk palette. */
 .button:focus-visible, .external-link:focus-visible { outline: 3px solid var(--secondaryText); outline-offset: 4px; }
+
+/* Native buttons inherit the page typography and provide keyboard activation. */
+button.toggle { font: inherit; line-height: inherit; }
+.slidedown[hidden] { display: none; }
+
+.slidedown:not([hidden]) { height: auto; overflow: visible; }

@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <!-- Add your name below -->
   <title>Yin Huang</title>
-  <link rel="stylesheet" href="css/style.css?v=dusk-dm-sans">
+  <link rel="stylesheet" href="css/style.css?v=accessible-video-final">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
@@ -28,8 +28,8 @@
     </div>
     <!-- Replace the # inside of the href="#" with your links. -->
     <div class="links-container">
-      <div class="button toggle">Blog post</div>
-      <div class="slidedown">
+      <button type="button" class="button toggle" id="blog-toggle" aria-expanded="false" aria-controls="blog-panel">Blog post</button>
+      <div class="slidedown" id="blog-panel" role="region" aria-labelledby="blog-toggle" hidden>
         <div class="description">
           <h2>I Used AI to Build My Project. Now I Have to Explain It in Interviews.</h2>
           <p>AI can help build a working app, but can you explain how it works? Explore comprehension debt and three practical ways to understand your code and prepare for technical interviews.</p>
@@ -37,17 +37,17 @@
         </div>
       </div>
 
-      <div class="button toggle">Video</div>
-      <div class="slidedown">
+      <button type="button" class="button toggle" id="video-toggle" aria-expanded="false" aria-controls="video-panel">Video</button>
+      <div class="slidedown" id="video-panel" role="region" aria-labelledby="video-toggle" hidden>
         <div class="description">
-          <h2>Video Project: Coming Soon</h2>
-          <p>A video project for Writing and Digital Media is in development. Check back for the finished story and a link to watch.</p>
-          <a href="https://www.youtube.com/" class="external-link" target="_blank" rel="noopener noreferrer">YouTube (video link pending)</a>
+          <h2>Can You Explain the Code AI Wrote?</h2>
+          <p>AI can write code that runs—but can you explain why it breaks? Follow a short Python example to predict results, test edge cases, and prepare to discuss AI-assisted projects in technical interviews.</p>
+          <a href="https://youtu.be/a5L3k49N2fY" class="external-link" target="_blank" rel="noopener noreferrer">Watch the video (2:17)</a>
         </div>
       </div>
 
-      <div class="button toggle">Podcast</div>
-      <div class="slidedown">
+      <button type="button" class="button toggle" id="podcast-toggle" aria-expanded="false" aria-controls="podcast-panel">Podcast</button>
+      <div class="slidedown" id="podcast-panel" role="region" aria-labelledby="podcast-toggle" hidden>
         <div class="description">
           <h2>Real or Robot? — How AI Is Changing the Way College Students Learn</h2>
           <p>A student-led podcast exploring how artificial intelligence is changing college education. Through a real-or-AI guessing game and group discussions, we examine AI's impact on learning, critical thinking, and academic integrity.</p>
@@ -71,7 +71,7 @@
         href="https://www.w3schools.com/howto/howto_website_create_linktree.asp" target="_blank">w3schools</a>.
     </p>
   </div>
-  <script type="text/javascript" src="js/slider.js"></script>
+  <script type="text/javascript" src="js/slider.js?v=accessible-panels"></script>
 </body>
 
 </html>
